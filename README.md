@@ -35,6 +35,19 @@ solutions that drive **revenue, reduce cost, and enable data-driven decision mak
 **Cloud: AWS (S3, Lambda, EC2), GCP**
 **Automation: Selenium, UiPath**
 
+📘 **Highlighted Projects**
+
+🔹 **Marketing Mix Model (MMM) – ROI Optimization**
+
+🔹 **Risk Scoring Engine**
+
+🔹 **Resume–Job Matching Model (NLP)**
+
+🔹 **Customer Propensity Model**
+
+🔹 **Data Visualisation**
+
+
 🏆 **Achievements**
 
 **Best Performer (Sep 2022 & Jan 2023)**
