@@ -1,13 +1,16 @@
 👋 Hi, I'm **Gyan Vardhan**
 **Sr. Data Analyst | Data Scientist | Business Analytics Expert | AI Modeller | AI Explorer**
 
+
 🔍 **Turning raw data into business impact** • 💡 **ML, Analytics, ROI Optimization**
+
 
 🌐 **Portfolio: www.aivgyaan.com**
 
 🔗 LinkedIn: **linkedin.com/in/gyan-vardhan-data-scientist**
 📂 Projects: **See pinned repos below**
 📫 Email: **vgyaan91@gmail.com**
+
 
 🚀 **What I Do**
 
@@ -26,6 +29,7 @@ solutions that drive **revenue, reduce cost, and enable data-driven decision mak
 
 ✔ **Sales/Marketing funnel optimization**
 
+
 🛠 **Tech Stack**
 
 **Languages: Python, R, SQL**
@@ -34,6 +38,7 @@ solutions that drive **revenue, reduce cost, and enable data-driven decision mak
 **Visualization: Power BI, Tableau, QuickSight**
 **Cloud: AWS (S3, Lambda, EC2), GCP**
 **Automation: Selenium, UiPath**
+
 
 📘 **Highlighted Projects**
 
@@ -55,6 +60,7 @@ solutions that drive **revenue, reduce cost, and enable data-driven decision mak
 **Hall of Fame Winner – IndiaMart (2016)**
 
 **Article Published – Water Today Magazine**
+
 
 📫 **Connect With Me**
 
